@@ -1,0 +1,25 @@
+{
+	"compilerOptions": {
+		"baseUrl": "./",
+		"emitDecoratorMetadata": true,
+		"esModuleInterop": true,
+		"experimentalDecorators": true,
+		"importHelpers": true,
+		"module": "CommonJS",
+		"allowJs": true,
+		// "composite": true,
+		"outDir": "dist",
+		"removeComments": true,
+		"resolveJsonModule": true,
+		"sourceMap": true,
+		"strict": false,
+		"target": "es2019",
+		"moduleResolution": "node",
+		"strictPropertyInitialization": false,
+		"paths": {},
+		"types": ["node"],
+		"typeRoots": ["node_modules/@types"]
+	},
+	"include": ["src/**/*.ts"],
+	"exclude": ["dist/public", "src/storage/", "src/templates/"]
+}

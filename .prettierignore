@@ -1,0 +1,10 @@
+build
+dist
+node_modules
+src/public/
+src/utils/sms.ts
+
+*.hbs
+*.min.css
+*.min.js
+*.min.ts

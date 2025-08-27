@@ -1,0 +1,17 @@
+PORT: 3300
+NODE_ENV: "development"
+env: "local"
+ROOT: "http://localhost:3300/"
+
+DB:
+    host: "localhost"
+    user: "root"
+    password: "root"
+    database: "test"
+    port: "3306"
+    synchronize: true
+    logging: false
+    connectionLimit: 1
+
+apiKeysPath: "/home/rahul/Documents/keys/apiKeys.json" 
+
